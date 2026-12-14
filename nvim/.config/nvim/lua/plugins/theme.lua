@@ -1,1 +1,0 @@
-/home/milan/.config/omarchy/current/theme/neovim.lua
